@@ -1,0 +1,16 @@
+/* style.css */
+
+body {
+
+    font-family: "Oswald";
+    background-color: rgb(188,255,255);
+    color: rgb(225,0,0);
+    text-align: center;
+}
+
+
+
+img {
+    width: 500px;
+    height: 500px;
+}
